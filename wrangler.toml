@@ -2,6 +2,14 @@ name = "tgproxy"
 main = "telegram_webproxy.js"
 compatibility_date = "2025-01-01"
 workers_dev = true
+routes = [
+  { pattern = "tg.lwi.kdns.fr", custom_domain = true },
+  { pattern = "cftg.lwi.kdns.fr/*", zone_name = "lwi.kdns.fr" }
+]
+
+
+
+
 
 
 
